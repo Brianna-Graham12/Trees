@@ -181,8 +181,8 @@ private void inOrder(Node localRoot){
 }
 
 /*
-This method recursively traverses the tree
-in the order of left, right, and root.
+Method recursively traverses the tree
+in the order of left, right, and root
 */
 private void postOrder(Node localRoot) {
 
@@ -200,16 +200,15 @@ private void postOrder(Node localRoot) {
     // Prints the current node
     System.out.print(localRoot.iData + " ");
 }/*
-This method calls isBST starting at the root.
+Mwrhod calls isBST starting at the root
 */
 public void checkBST() {
     isBST(root);
 }
 
-/*
-This method checks if the tree follows the
-rules of a binary search tree.
-*/
+
+//checks if the tree follows the rules of a binary search tree
+
 private void isBST(Node localRoot) {
 
     if (valid(localRoot, Long.MIN_VALUE, Long.MAX_VALUE)) {
@@ -221,10 +220,9 @@ private void isBST(Node localRoot) {
     }
 }
 
-/*
-This helper method checks if each node is
-within its allowed minimum and maximum values.
-*/
+
+//checks if each node is within its allowed minimum and maximum values
+
 private boolean valid(Node node, long min, long max) {
 
     // Base case
@@ -242,10 +240,9 @@ private boolean valid(Node node, long min, long max) {
         && valid(node.rightChild, node.iData, max);
 }
 
-/*
-This method deletes all nodes containing
-the given key.
-*/
+
+//This method deletes all nodes containing the key
+
 public boolean delete(int key) {
 
     // Keeps track of whether a node was deleted
@@ -263,10 +260,9 @@ public boolean delete(int key) {
     return deleted;
 }
 
-/*
-This helper method recursively searches for
-and deletes one node at a time.
-*/
+//recursively searches for
+//deletes one node at a time
+
 private Node deleteOne(Node node, int key) {
 
     // Base case
@@ -318,8 +314,8 @@ private Node deleteOne(Node node, int key) {
     return node;
 }
 /*
-This method displays the tree level by level
-using a queue.
+method displays the tree level by level
+using a queue
 */
 public void displayTreeLevels() {
 
@@ -368,8 +364,8 @@ public void displayTreeLevels() {
     }
 }
 /*
-This method finds a node using its iData and
-dData values and displays its children.
+finds a node using its iData and
+dData values and displays its children
 */
 public void displaymyChilds(int id, double dd) {
 
@@ -423,9 +419,9 @@ public void displaymyChilds(int id, double dd) {
         System.out.println("No right child.");
     }
 }
-/*
-This method displays all the leaves in the tree.
-*/
+
+//method displays all the leaves in the tree.
+
 public void displayLeaves() {
 
     // Starts the recursive method at the root
@@ -433,8 +429,8 @@ public void displayLeaves() {
 }
 
 /*
-This helper method recursively searches for
-nodes that do not have children.
+method recursively searches for
+nodes that do not have children
 */
 private void displayLeaves(Node node) {
 
