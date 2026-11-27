@@ -456,10 +456,7 @@ private void displayLeaves(Node node) {
     }
 }
 }
-/*
-This class tests all the methods in the Tree class
-by allowing the user to select an option from the menu.
-*/
+
 class HWTrees {
     public static void main(String[] args) throws IOException {
 
